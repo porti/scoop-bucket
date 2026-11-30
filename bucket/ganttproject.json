@@ -1,10 +1,10 @@
 {
-    "version": "3.3.3323",
+    "version": "3.4.3400",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.3.3323/ganttproject-3.3.3323.zip",
-            "hash": "fa3910fd502bf8b2864cbd2bba8befa3b90a10970e1cade6f81feb1672033626"
+            "url": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.4.3400/ganttproject-3.4.3400.zip",
+            "hash": "30b6643811155e95e9306bf5216ef831d60d1f65014b20ab8e2498d2425a1efc"
         }
     },
     "homepage": "https://github.com/bardsoftware/ganttproject",
